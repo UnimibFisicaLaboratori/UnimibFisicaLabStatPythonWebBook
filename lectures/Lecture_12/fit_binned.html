@@ -504,7 +504,7 @@ document.write(`
 can also be <strong>applied in the case of histograms</strong>, i.e., binned distributions,
 where one wants to fit a function to the distribution of counts in each bin:
 <img alt="histo" src="../../_images/histo_and_pdf.png" /></p></li>
-<li><p>In this case, the content of each bin is a <strong>number of events <span class="math notranslate nohighlight">\(n_i\)</span></strong></p></li>
+<li><p>In this case, the content of each bin is a <strong>number of events <span class="math notranslate nohighlight">\(n_i\)</span></strong>, the total number of events is <span class="math notranslate nohighlight">\(N\)</span> and the total number of bins is <span class="math notranslate nohighlight">\(K\)</span></p></li>
 <li><p>If the number of bins and the average number of events in each of them is not small,
 one can assume that the random variable <span class="math notranslate nohighlight">\(n_i\)</span> follows a <strong>Poisson statistic</strong></p></li>
 </ul>
@@ -520,13 +520,14 @@ the function <em><strong>Q<sup>2</sup>(θ)</strong></em> is usually the followin
 </ul>
 <div class="math notranslate nohighlight">
 \[
-  Q^2(\theta) = \sum_{i=1}^N\left(\frac{n_i-f(x_i,\theta)}{\sqrt{n_i}}\right)^2
+  Q^2(\theta) = \sum_{i=1}^K\left(\frac{n_i-N\pi_i(\theta)}{\sqrt{n_i}}\right)^2
   \]</div>
 <ul class="simple">
 <li><p>The value of <span class="math notranslate nohighlight">\(y_i\)</span> from the previous lesson is <strong>replaced by <span class="math notranslate nohighlight">\(\mathbf{n_i}\)</span></strong></p></li>
+<li><p>THe value of <span class="math notranslate nohighlight">\(f(x_i,\theta)\)</span> from the previous lesson is <strong>replaced by the expected number of events <span class="math notranslate nohighlight">\(\pi_i(\theta)\)</span></strong></p></li>
 <li><p>The <strong>uncertainty on <span class="math notranslate nohighlight">\(\mathbf{n_i}\)</span></strong> is calculated as its square root, as it’s assumed following the Poisson statistic</p></li>
-<li><p>The value of <span class="math notranslate nohighlight">\(x_i\)</span> is the <strong>center of the corresponding bin</strong></p></li>
-<li><p>The number of bins in the histogram is <span class="math notranslate nohighlight">\(N\)</span></p></li>
+<li><p>The expected number of events <span class="math notranslate nohighlight">\(\pi(\theta)\)</span> in each bin shall be calculated integrating the probability density function, and therefore <strong>is where the dependence on the parameters is</strong></p></li>
+<li><p>The number of bins in the histogram is <span class="math notranslate nohighlight">\(K\)</span></p></li>
 </ul>
 </section>
 <section id="fit-of-binned-distributions-with-the-maximum-likelihood-method">
@@ -538,7 +539,7 @@ with expected value <span class="math notranslate nohighlight">\(\mu = F_i(\thet
 </ul>
 <div class="math notranslate nohighlight">
 \[
-  \mathcal{L}(\theta) = \prod_{i=1}^N \frac{e^{-f(x_i,\theta)}F_i(\theta)^{n_i}}{n_i!}
+  \mathcal{L}(\theta) = \prod_{i=1}^K \frac{e^{-f(x_i,\theta)}\pi_i(\theta)^{n_i}}{n_i!}
   \]</div>
 <ul class="simple">
 <li><p>where <span class="math notranslate nohighlight">\(F_i(\theta)\)</span> is the <strong>expected number of events</strong> in each bin</p></li>
@@ -579,15 +580,7 @@ consisting of an <strong>exponential background distribution added to a Gaussian
 therefore the fit has to be performed with an <strong>extended Likelihood</strong></p>
 <div class="tip admonition">
 <p class="admonition-title">Tip</p>
-<p>In the extended likelihood function, the yields of each component are considered as free parameters and a Poisson distribution is assumed</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
-\mathcal{L}(\nu,\theta) &amp;= Pois(N; \nu)\mathcal{L}(\theta)\\
-&amp;=\frac{\nu^Ne^{-\nu}}{N!}\prod_{i=1}^N \frac{e^{-f(x_i,\theta)}F_i(\theta)^{n_i}}{n_i!}\\
-&amp;=\frac{e^{-\nu}}{N!}\prod_{i=1}^N \nu\frac{e^{-f(x_i,\theta)}F_i(\theta)^{n_i}}{n_i!}
-\end{align}
-\end{split}\]</div>
+<p>In the extended likelihood function, the yields of each component are considered as free parameters and a Poisson distribution is assumed in each bin, which is equivalent to assuming a multinomial distribution for the bin population multiplied by an overall Poisson distribution for the total number of events.</p>
 </div>
 </li>
 <li><p><strong>Graphically</strong>,

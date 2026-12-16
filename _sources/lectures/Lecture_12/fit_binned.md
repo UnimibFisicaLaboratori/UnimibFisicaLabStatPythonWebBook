@@ -6,7 +6,7 @@
     can also be **applied in the case of histograms**, i.e., binned distributions, 
     where one wants to fit a function to the distribution of counts in each bin:
   ![histo](../../figs/histo_and_pdf.png)
-  * In this case, the content of each bin is a **number of events $n_i$**
+  * In this case, the content of each bin is a **number of events $n_i$**, the total number of events is $N$ and the total number of bins is $K$
   * If the number of bins and the average number of events in each of them is not small, 
     one can assume that the random variable $n_i$ follows a **Poisson statistic**
 
@@ -20,13 +20,14 @@
     the function ***Q<sup>2</sup>(&theta;)*** is usually the following (**Neyman's formulation**):
 
   $$
-  Q^2(\theta) = \sum_{i=1}^N\left(\frac{n_i-f(x_i,\theta)}{\sqrt{n_i}}\right)^2
+  Q^2(\theta) = \sum_{i=1}^K\left(\frac{n_i-N\pi_i(\theta)}{\sqrt{n_i}}\right)^2
   $$
 
   * The value of $y_i$ from the previous lesson is **replaced by $\mathbf{n_i}$**
+  * THe value of $f(x_i,\theta)$ from the previous lesson is **replaced by the expected number of events $\pi_i(\theta)$**
   * The **uncertainty on $\mathbf{n_i}$** is calculated as its square root, as it's assumed following the Poisson statistic
-  * The value of $x_i$ is the **center of the corresponding bin**
-  * The number of bins in the histogram is $N$
+  * The expected number of events $\pi(\theta)$ in each bin shall be calculated integrating the probability density function, and therefore **is where the dependence on the parameters is**
+  * The number of bins in the histogram is $K$
 
 ### Fit of binned distributions with the maximum likelihood method
 
@@ -35,7 +36,7 @@
     with expected value $\mu = F_i(\theta)$:
 
   $$
-  \mathcal{L}(\theta) = \prod_{i=1}^N \frac{e^{-f(x_i,\theta)}F_i(\theta)^{n_i}}{n_i!}
+  \mathcal{L}(\theta) = \prod_{i=1}^K \frac{e^{-f(x_i,\theta)}\pi_i(\theta)^{n_i}}{n_i!}
   $$
 
   * where $F_i(\theta)$ is the **expected number of events** in each bin
@@ -67,15 +68,7 @@
     therefore the fit has to be performed with an **extended Likelihood**
     `````{admonition} Tip
     :class: tip
-    In the extended likelihood function, the yields of each component are considered as free parameters and a Poisson distribution is assumed
-    
-    $$
-    \begin{align}
-    \mathcal{L}(\nu,\theta) &= Pois(N; \nu)\mathcal{L}(\theta)\\
-    &=\frac{\nu^Ne^{-\nu}}{N!}\prod_{i=1}^N \frac{e^{-f(x_i,\theta)}F_i(\theta)^{n_i}}{n_i!}\\
-    &=\frac{e^{-\nu}}{N!}\prod_{i=1}^N \nu\frac{e^{-f(x_i,\theta)}F_i(\theta)^{n_i}}{n_i!}
-    \end{align}
-    $$
+    In the extended likelihood function, the yields of each component are considered as free parameters and a Poisson distribution is assumed in each bin, which is equivalent to assuming a multinomial distribution for the bin population multiplied by an overall Poisson distribution for the total number of events.
     `````
   * **Graphically**, 
     the model has a decreasing trend that rises when the Gaussian term becomes significant, 
