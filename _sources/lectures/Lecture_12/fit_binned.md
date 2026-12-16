@@ -36,10 +36,10 @@
     with expected value $\mu = F_i(\theta)$:
 
   $$
-  \mathcal{L}(\theta) = \prod_{i=1}^K \frac{e^{-f(x_i,\theta)}\pi_i(\theta)^{n_i}}{n_i!}
+  \mathcal{L}(\theta) = \prod_{i=1}^K \frac{e^{-\pi_i(\theta)}\pi_i(\theta)^{n_i}}{n_i!}
   $$
 
-  * where $F_i(\theta)$ is the **expected number of events** in each bin
+  * where $\pi_i(\theta)$ is the **expected number of events** in each bin
 
 ### Choosing amongst the least squares and the maximum likelihood
 
