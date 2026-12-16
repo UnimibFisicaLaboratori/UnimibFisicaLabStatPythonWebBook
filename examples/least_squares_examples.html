@@ -16,43 +16,46 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -60,38 +63,35 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'examples/least_squares_examples';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
       method="get">
@@ -99,7 +99,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -107,15 +106,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -126,7 +169,8 @@
       
         
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -156,21 +200,17 @@
     
     
     <img src="../_static/logo_unimib.png" class="logo__image only-light" alt="Laboratorio di Calcolo e Statistica - Home"/>
-    <script>document.write(`<img src="../_static/logo_unimib.png" class="logo__image only-dark" alt="Laboratorio di Calcolo e Statistica - Home"/>`);</script>
+    <img src="../_static/logo_unimib.png" class="logo__image only-dark pst-js-only" alt="Laboratorio di Calcolo e Statistica - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -269,9 +309,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -401,7 +446,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -415,25 +460,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -455,7 +492,7 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-regression-exercise">A regression exercise</a></li>
 </ul>
             </nav>
@@ -499,10 +536,10 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.legend.Legend at 0x71f2b4abf1f0&gt;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.legend.Legend at 0x750ff08a6e10&gt;
 </pre></div>
 </div>
-<img alt="../_images/8af054fa612a75522f7799120c9c43716023e87930195abb8697bcbb4744b1e3.png" src="../_images/8af054fa612a75522f7799120c9c43716023e87930195abb8697bcbb4744b1e3.png" />
+<img alt="../_images/79aa98e6d8aacb136adcaf64790077c8c2ca916642905421ef1b3659f508ffaa.png" src="../_images/79aa98e6d8aacb136adcaf64790077c8c2ca916642905421ef1b3659f508ffaa.png" />
 </div>
 </div>
 <p>Let’s now fit the data! We’ll use <a class="reference external" href="https://iminuit.readthedocs.io/en/stable/index.html"><code class="docutils literal notranslate"><span class="pre">iminuit</span></code></a>.
@@ -628,11 +665,11 @@ Then we load the function template that creates a <em>cost</em> function corresp
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-16T06:39:06.372798</dc:date>
+    <dc:date>2026-12-16T07:02:21.644556</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -652,8 +689,8 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 25.903365 268.321635 
-L 356.99976 268.321635 
+    <path d="M 25.903365 267.99976 
+L 356.99976 267.99976 
 L 356.99976 3.00024 
 L 25.903365 3.00024 
 z
@@ -663,19 +700,19 @@ z
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="ma6b7b0706d" d="M 0 0 
+       <path id="mfac049d189" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#ma6b7b0706d" x="40.953201" y="268.321635" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mfac049d189" x="40.953201" y="267.99976" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 1 -->
-      <g transform="translate(37.771951 282.920073) scale(0.1 -0.1)">
+      <g transform="translate(37.771951 282.597416) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-31" d="M 794 531 
+        <path id="DejaVuSans-14" d="M 794 531 
 L 1825 531 
 L 1825 4091 
 L 703 3866 
@@ -690,21 +727,21 @@ L 794 531
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-31"/>
+       <use xlink:href="#DejaVuSans-14"/>
       </g>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#ma6b7b0706d" x="101.152546" y="268.321635" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mfac049d189" x="101.152546" y="267.99976" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 2 -->
-      <g transform="translate(97.971296 282.920073) scale(0.1 -0.1)">
+      <g transform="translate(97.971296 282.597416) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-32" d="M 1228 531 
+        <path id="DejaVuSans-15" d="M 1228 531 
 L 3431 531 
 L 3431 0 
 L 469 0 
@@ -729,21 +766,21 @@ Q 1991 1309 1228 531
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-32"/>
+       <use xlink:href="#DejaVuSans-15"/>
       </g>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#ma6b7b0706d" x="161.35189" y="268.321635" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mfac049d189" x="161.35189" y="267.99976" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 3 -->
-      <g transform="translate(158.17064 282.920073) scale(0.1 -0.1)">
+      <g transform="translate(158.17064 282.597416) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-33" d="M 2597 2516 
+        <path id="DejaVuSans-16" d="M 2597 2516 
 Q 3050 2419 3304 2112 
 Q 3559 1806 3559 1356 
 Q 3559 666 3084 287 
@@ -776,21 +813,21 @@ Q 3006 2619 2597 2516
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-33"/>
+       <use xlink:href="#DejaVuSans-16"/>
       </g>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#ma6b7b0706d" x="221.551235" y="268.321635" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mfac049d189" x="221.551235" y="267.99976" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 4 -->
-      <g transform="translate(218.369985 282.920073) scale(0.1 -0.1)">
+      <g transform="translate(218.369985 282.597416) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-34" d="M 2419 4116 
+        <path id="DejaVuSans-17" d="M 2419 4116 
 L 825 1625 
 L 2419 1625 
 L 2419 4116 
@@ -810,21 +847,21 @@ L 2253 4666
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-34"/>
+       <use xlink:href="#DejaVuSans-17"/>
       </g>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#ma6b7b0706d" x="281.750579" y="268.321635" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mfac049d189" x="281.750579" y="267.99976" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 5 -->
-      <g transform="translate(278.569329 282.920073) scale(0.1 -0.1)">
+      <g transform="translate(278.569329 282.597416) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-35" d="M 691 4666 
+        <path id="DejaVuSans-18" d="M 691 4666 
 L 3169 4666 
 L 3169 4134 
 L 1269 4134 
@@ -850,21 +887,21 @@ L 691 4666
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-35"/>
+       <use xlink:href="#DejaVuSans-18"/>
       </g>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#ma6b7b0706d" x="341.949924" y="268.321635" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mfac049d189" x="341.949924" y="267.99976" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 6 -->
-      <g transform="translate(338.768674 282.920073) scale(0.1 -0.1)">
+      <g transform="translate(338.768674 282.597416) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-36" d="M 2113 2584 
+        <path id="DejaVuSans-19" d="M 2113 2584 
 Q 1688 2584 1439 2293 
 Q 1191 2003 1191 1497 
 Q 1191 994 1439 701 
@@ -895,7 +932,7 @@ Q 3103 4656 3366 4563
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-36"/>
+       <use xlink:href="#DejaVuSans-19"/>
       </g>
      </g>
     </g>
@@ -904,26 +941,26 @@ z
     <g id="ytick_1">
      <g id="line2d_7">
       <defs>
-       <path id="me11bb4d9fd" d="M 0 0 
+       <path id="me2d6f061e9" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#me11bb4d9fd" x="25.903365" y="232.919513" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#me2d6f061e9" x="25.903365" y="232.640587" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
       <!-- 1.0 -->
-      <g transform="translate(3.00024 236.718732) scale(0.1 -0.1)">
+      <g transform="translate(3.00024 236.439415) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-2e" d="M 684 794 
+        <path id="DejaVuSans-11" d="M 684 794 
 L 1344 794 
 L 1344 0 
 L 684 0 
 L 684 794 
 z
 " transform="scale(0.015625)"/>
-        <path id="DejaVuSans-30" d="M 2034 4250 
+        <path id="DejaVuSans-13" d="M 2034 4250 
 Q 1547 4250 1301 3770 
 Q 1056 3291 1056 2328 
 Q 1056 1369 1301 889 
@@ -945,153 +982,153 @@ Q 1250 4750 2034 4750
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-2e" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(95.410156 0)"/>
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(95.40625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_8">
       <g>
-       <use xlink:href="#me11bb4d9fd" x="25.903365" y="194.016083" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#me2d6f061e9" x="25.903365" y="193.784352" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
       <!-- 1.5 -->
-      <g transform="translate(3.00024 197.815302) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-2e" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-35" transform="translate(95.410156 0)"/>
+      <g transform="translate(3.00024 197.58318) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(95.40625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_9">
       <g>
-       <use xlink:href="#me11bb4d9fd" x="25.903365" y="155.112653" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#me2d6f061e9" x="25.903365" y="154.928117" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
       <!-- 2.0 -->
-      <g transform="translate(3.00024 158.911871) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-2e" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(95.410156 0)"/>
+      <g transform="translate(3.00024 158.726945) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(95.40625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_10">
       <g>
-       <use xlink:href="#me11bb4d9fd" x="25.903365" y="116.209222" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#me2d6f061e9" x="25.903365" y="116.071883" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
       <!-- 2.5 -->
-      <g transform="translate(3.00024 120.008441) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-2e" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-35" transform="translate(95.410156 0)"/>
+      <g transform="translate(3.00024 119.870711) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(95.40625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_11">
       <g>
-       <use xlink:href="#me11bb4d9fd" x="25.903365" y="77.305792" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#me2d6f061e9" x="25.903365" y="77.215648" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
       <!-- 3.0 -->
-      <g transform="translate(3.00024 81.105011) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-33"/>
-       <use xlink:href="#DejaVuSans-2e" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(95.410156 0)"/>
+      <g transform="translate(3.00024 81.014476) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-16"/>
+       <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(95.40625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_12">
       <g>
-       <use xlink:href="#me11bb4d9fd" x="25.903365" y="38.402362" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#me2d6f061e9" x="25.903365" y="38.359413" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_12">
       <!-- 3.5 -->
-      <g transform="translate(3.00024 42.20158) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-33"/>
-       <use xlink:href="#DejaVuSans-2e" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-35" transform="translate(95.410156 0)"/>
+      <g transform="translate(3.00024 42.158242) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-16"/>
+       <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(95.40625 0)"/>
       </g>
      </g>
     </g>
    </g>
    <g id="LineCollection_1">
-    <path d="M 40.953201 256.261572 
-L 40.953201 240.700199 
-" clip-path="url(#p8934918906)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
-    <path d="M 101.152546 217.358141 
-L 101.152546 201.796769 
-" clip-path="url(#p8934918906)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
-    <path d="M 161.35189 170.674025 
-L 161.35189 155.112653 
-" clip-path="url(#p8934918906)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
-    <path d="M 221.551235 123.989908 
-L 221.551235 108.428536 
-" clip-path="url(#p8934918906)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
-    <path d="M 281.750579 77.305792 
-L 281.750579 61.74442 
-" clip-path="url(#p8934918906)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
-    <path d="M 341.949924 30.621676 
-L 341.949924 15.060303 
-" clip-path="url(#p8934918906)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 40.953201 255.954327 
+L 40.953201 240.411833 
+" clip-path="url(#pe7f9ea7040)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 101.152546 217.098093 
+L 101.152546 201.555599 
+" clip-path="url(#pe7f9ea7040)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 161.35189 170.470611 
+L 161.35189 154.928117 
+" clip-path="url(#pe7f9ea7040)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 221.551235 123.84313 
+L 221.551235 108.300636 
+" clip-path="url(#pe7f9ea7040)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 281.750579 77.215648 
+L 281.750579 61.673154 
+" clip-path="url(#pe7f9ea7040)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 341.949924 30.588167 
+L 341.949924 15.045673 
+" clip-path="url(#pe7f9ea7040)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
    </g>
    <g id="line2d_13">
-    <path d="M 40.953201 252.185974 
-L 48.874168 246.189581 
-L 56.795134 240.193187 
-L 64.7161 234.196794 
-L 72.637067 228.200401 
-L 80.558033 222.204007 
-L 88.478999 216.207614 
-L 96.399966 210.21122 
-L 104.320932 204.214827 
-L 112.241899 198.218434 
-L 120.162865 192.22204 
-L 128.083831 186.225647 
-L 136.004798 180.229253 
-L 143.925764 174.23286 
-L 151.846731 168.236467 
-L 159.767697 162.240073 
-L 167.688663 156.24368 
-L 175.60963 150.247286 
-L 183.530596 144.250893 
-L 191.451562 138.2545 
-L 199.372529 132.258106 
-L 207.293495 126.261713 
-L 215.214462 120.265319 
-L 223.135428 114.268926 
-L 231.056394 108.272533 
-L 238.977361 102.276139 
-L 246.898327 96.279746 
-L 254.819294 90.283352 
-L 262.74026 84.286959 
-L 270.661226 78.290566 
-L 278.582193 72.294172 
-L 286.503159 66.297779 
-L 294.424126 60.301385 
-L 302.345092 54.304992 
-L 310.266058 48.308599 
-L 318.187025 42.312205 
-L 326.107991 36.315812 
-L 334.028957 30.319418 
-L 341.949924 24.323025 
-" clip-path="url(#p8934918906)" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 40.953201 251.883674 
+L 48.874168 245.894555 
+L 56.795134 239.905436 
+L 64.7161 233.916318 
+L 72.637067 227.927199 
+L 80.558033 221.93808 
+L 88.478999 215.948961 
+L 96.399966 209.959842 
+L 104.320932 203.970723 
+L 112.241899 197.981604 
+L 120.162865 191.992485 
+L 128.083831 186.003367 
+L 136.004798 180.014248 
+L 143.925764 174.025129 
+L 151.846731 168.03601 
+L 159.767697 162.046891 
+L 167.688663 156.057772 
+L 175.60963 150.068653 
+L 183.530596 144.079535 
+L 191.451562 138.090416 
+L 199.372529 132.101297 
+L 207.293495 126.112178 
+L 215.214462 120.123059 
+L 223.135428 114.13394 
+L 231.056394 108.144821 
+L 238.977361 102.155702 
+L 246.898327 96.166584 
+L 254.819294 90.177465 
+L 262.74026 84.188346 
+L 270.661226 78.199227 
+L 278.582193 72.210108 
+L 286.503159 66.220989 
+L 294.424126 60.23187 
+L 302.345092 54.242751 
+L 310.266058 48.253633 
+L 318.187025 42.264514 
+L 326.107991 36.275395 
+L 334.028957 30.286276 
+L 341.949924 24.297157 
+" clip-path="url(#pe7f9ea7040)" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_14">
     <defs>
-     <path id="m50dde4ebc2" d="M 0 3 
+     <path id="m949ce99af1" d="M 0 3 
 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
 C 2.683901 1.55874 3 0.795609 3 0 
 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
@@ -1103,28 +1140,28 @@ C -1.55874 2.683901 -0.795609 3 0 3
 z
 " style="stroke: #000000"/>
     </defs>
-    <g clip-path="url(#p8934918906)">
-     <use xlink:href="#m50dde4ebc2" x="40.953201" y="248.480886" style="stroke: #000000"/>
-     <use xlink:href="#m50dde4ebc2" x="101.152546" y="209.577455" style="stroke: #000000"/>
-     <use xlink:href="#m50dde4ebc2" x="161.35189" y="162.893339" style="stroke: #000000"/>
-     <use xlink:href="#m50dde4ebc2" x="221.551235" y="116.209222" style="stroke: #000000"/>
-     <use xlink:href="#m50dde4ebc2" x="281.750579" y="69.525106" style="stroke: #000000"/>
-     <use xlink:href="#m50dde4ebc2" x="341.949924" y="22.840989" style="stroke: #000000"/>
+    <g clip-path="url(#pe7f9ea7040)">
+     <use xlink:href="#m949ce99af1" x="40.953201" y="248.18308" style="stroke: #000000"/>
+     <use xlink:href="#m949ce99af1" x="101.152546" y="209.326846" style="stroke: #000000"/>
+     <use xlink:href="#m949ce99af1" x="161.35189" y="162.699364" style="stroke: #000000"/>
+     <use xlink:href="#m949ce99af1" x="221.551235" y="116.071883" style="stroke: #000000"/>
+     <use xlink:href="#m949ce99af1" x="281.750579" y="69.444401" style="stroke: #000000"/>
+     <use xlink:href="#m949ce99af1" x="341.949924" y="22.81692" style="stroke: #000000"/>
     </g>
    </g>
    <g id="patch_3">
-    <path d="M 25.903365 268.321635 
+    <path d="M 25.903365 267.99976 
 L 25.903365 3.00024 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 356.99976 268.321635 
+    <path d="M 356.99976 267.99976 
 L 356.99976 3.00024 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
-    <path d="M 25.903365 268.321635 
-L 356.99976 268.321635 
+    <path d="M 25.903365 267.99976 
+L 356.99976 267.99976 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
@@ -1135,8 +1172,8 @@ L 356.99976 3.00024
   </g>
  </g>
  <defs>
-  <clipPath id="p8934918906">
-   <rect x="25.903365" y="3.00024" width="331.096395" height="265.321395"/>
+  <clipPath id="pe7f9ea7040">
+   <rect x="25.903365" y="3.00024" width="331.096395" height="264.99952"/>
   </clipPath>
  </defs>
 </svg>
@@ -1248,7 +1285,7 @@ q = 0.167 +/- 0.093
 <div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Text(0, 0.5, 'y')
 </pre></div>
 </div>
-<img alt="../_images/41f9fd6e5c5b5ec85255f8249103a00f7709cdfca2afe47dd67531e63787830f.png" src="../_images/41f9fd6e5c5b5ec85255f8249103a00f7709cdfca2afe47dd67531e63787830f.png" />
+<img alt="../_images/9552ddc552a839e0fd8c025f1e864a5b502089c001ab4d8b4105699529d4f229.png" src="../_images/9552ddc552a839e0fd8c025f1e864a5b502089c001ab4d8b4105699529d4f229.png" />
 </div>
 </div>
 </section>
@@ -1291,15 +1328,17 @@ q = 0.167 +/- 0.093
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-regression-exercise">A regression exercise</a></li>
 </ul>
   </nav></div>
@@ -1349,8 +1388,8 @@ By The Jupyter Book community
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
