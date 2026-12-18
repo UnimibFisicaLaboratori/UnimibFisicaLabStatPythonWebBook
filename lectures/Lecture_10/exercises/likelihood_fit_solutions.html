@@ -538,7 +538,7 @@ distributed according to an exponential probability density distribution.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>il valore di tau che massimizza il logaritmo della verosimiglianza è: 2.1845809840218853
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>il valore di tau che massimizza il logaritmo della verosimiglianza è: 1.8208373130107036
 </pre></div>
 </div>
 </div>
@@ -574,7 +574,7 @@ distributed according to an exponential probability density distribution.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../../_images/77afd8f7640da150d87f114a86cb19c6c55c0b88bc19bc70a0110d47e2760fed.png" src="../../../_images/77afd8f7640da150d87f114a86cb19c6c55c0b88bc19bc70a0110d47e2760fed.png" />
+<img alt="../../../_images/783bd9a6078093cc6d6b3a1f7031cd1097ec47138982b2e6f5c8213f6ae09988.png" src="../../../_images/783bd9a6078093cc6d6b3a1f7031cd1097ec47138982b2e6f5c8213f6ae09988.png" />
 </div>
 </div>
 </section>
@@ -625,10 +625,10 @@ How does the algorithm’s behavior change?</p></li>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>il valore di tau che massimizza il logaritmo della verosimiglianza è: 2.1845809840218853
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>il valore di tau che massimizza il logaritmo della verosimiglianza è: 1.8208373130107036
 </pre></div>
 </div>
-<img alt="../../../_images/0ae0916bfb8aedab0cc73d740da9ed750291b05a153a0e05e7f0b2282bfd7bbb.png" src="../../../_images/0ae0916bfb8aedab0cc73d740da9ed750291b05a153a0e05e7f0b2282bfd7bbb.png" />
+<img alt="../../../_images/9964821a780ea4eadce8a815376c2b0dd4d93e835da73d567bc155f49dde7fc7.png" src="../../../_images/9964821a780ea4eadce8a815376c2b0dd4d93e835da73d567bc155f49dde7fc7.png" />
 </div>
 </div>
 </section>
@@ -679,42 +679,7 @@ between the likelihood function and its maximum value:</p></li>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
-<span class="ne">KeyboardInterrupt</span><span class="g g-Whitespace">                         </span>Traceback (most recent call last)
-<span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">4</span><span class="p">],</span> <span class="n">line</span> <span class="mi">25</span>
-<span class="g g-Whitespace">     </span><span class="mi">21</span>     <span class="c1"># create a subsample</span>
-<span class="g g-Whitespace">     </span><span class="mi">22</span>     <span class="n">subsample</span> <span class="o">=</span> <span class="n">sample</span><span class="p">[:</span><span class="nb">int</span> <span class="p">(</span><span class="n">sample_size</span><span class="p">)]</span>
-<span class="g g-Whitespace">     </span><span class="mi">23</span>     <span class="n">llr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="n">tauaxis</span><span class="o">.</span><span class="n">size</span><span class="p">)</span>
-<span class="g g-Whitespace">     </span><span class="mi">24</span>     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span> <span class="p">(</span><span class="n">tauaxis</span><span class="o">.</span><span class="n">size</span><span class="p">)</span> <span class="p">:</span>
-<span class="ne">---&gt; </span><span class="mi">25</span>         <span class="n">tau_hat</span> <span class="o">=</span> <span class="n">sezioneAureaMax_LL</span> <span class="p">(</span><span class="n">loglikelihood</span><span class="p">,</span> <span class="n">exp_pdf</span><span class="p">,</span> <span class="n">subsample</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">5.</span><span class="p">,</span> <span class="mf">0.0001</span><span class="p">)</span>
-<span class="g g-Whitespace">     </span><span class="mi">26</span>         <span class="n">llr</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">loglikelihood_ratio</span> <span class="p">(</span><span class="n">tauaxis</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">exp_pdf</span><span class="p">,</span> <span class="n">subsample</span><span class="p">,</span> <span class="n">tau_hat</span><span class="p">)</span>
-<span class="g g-Whitespace">     </span><span class="mi">27</span>     <span class="n">plt</span><span class="o">.</span><span class="n">plot</span> <span class="p">(</span><span class="n">tauaxis</span><span class="p">,</span> <span class="n">llr</span><span class="p">,</span> <span class="n">color</span> <span class="o">=</span> <span class="n">colors</span><span class="p">[</span><span class="n">index</span><span class="p">],</span> <span class="n">label</span> <span class="o">=</span> <span class="nb">str</span> <span class="p">(</span><span class="n">sample_size</span><span class="p">)</span> <span class="o">+</span> <span class="s1">' events'</span><span class="p">)</span>
-<span class="g g-Whitespace">     </span><span class="mi">28</span>     <span class="n">index</span> <span class="o">=</span> <span class="n">index</span> <span class="o">+</span> <span class="mi">1</span>
-
-<span class="nn">File ~/work/UnimibFisicaLabStatPython/UnimibFisicaLabStatPython/book/lectures/Lecture_10/exercises/likelihood.py:81,</span> in <span class="ni">sezioneAureaMax_LL</span><span class="nt">(g, pdf, sample, x0, x1, prec)</span>
-<span class="g g-Whitespace">     </span><span class="mi">78</span> <span class="n">x3</span> <span class="o">=</span> <span class="n">x0</span> <span class="o">+</span> <span class="p">(</span><span class="mf">1.</span> <span class="o">-</span> <span class="n">r</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">x1</span> <span class="o">-</span> <span class="n">x0</span><span class="p">)</span>  
-<span class="g g-Whitespace">     </span><span class="mi">80</span> <span class="c1"># si restringe l'intervallo tenendo fisso uno dei due estremi e spostando l'altro        </span>
-<span class="ne">---&gt; </span><span class="mi">81</span> <span class="k">if</span> <span class="p">(</span><span class="n">g</span> <span class="p">(</span><span class="n">x3</span><span class="p">,</span> <span class="n">pdf</span><span class="p">,</span> <span class="n">sample</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">g</span> <span class="p">(</span><span class="n">x2</span><span class="p">,</span> <span class="n">pdf</span><span class="p">,</span> <span class="n">sample</span><span class="p">)):</span> 
-<span class="g g-Whitespace">     </span><span class="mi">82</span>     <span class="n">x0</span> <span class="o">=</span> <span class="n">x3</span>
-<span class="g g-Whitespace">     </span><span class="mi">83</span>     <span class="n">x1</span> <span class="o">=</span> <span class="n">x1</span>         
-
-<span class="nn">File ~/work/UnimibFisicaLabStatPython/UnimibFisicaLabStatPython/book/lectures/Lecture_10/exercises/likelihood.py:39,</span> in <span class="ni">loglikelihood</span><span class="nt">(theta, pdf, sample)</span>
-<span class="g g-Whitespace">     </span><span class="mi">37</span> <span class="n">risultato</span> <span class="o">=</span> <span class="mf">0.</span>
-<span class="g g-Whitespace">     </span><span class="mi">38</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">sample</span> <span class="p">:</span>
-<span class="ne">---&gt; </span><span class="mi">39</span>     <span class="k">if</span> <span class="p">(</span><span class="n">pdf</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">theta</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.</span><span class="p">)</span> <span class="p">:</span> <span class="n">risultato</span> <span class="o">=</span> <span class="n">risultato</span> <span class="o">+</span> <span class="n">log</span> <span class="p">(</span><span class="n">pdf</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">theta</span><span class="p">))</span>    
-<span class="g g-Whitespace">     </span><span class="mi">40</span> <span class="k">return</span> <span class="n">risultato</span>
-
-<span class="nn">File ~/work/UnimibFisicaLabStatPython/UnimibFisicaLabStatPython/book/lectures/Lecture_10/exercises/likelihood.py:9,</span> in <span class="ni">exp_pdf</span><span class="nt">(x, tau)</span>
-<span class="g g-Whitespace">      </span><span class="mi">5</span> <span class="k">def</span><span class="w"> </span><span class="nf">exp_pdf</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">tau</span><span class="p">)</span> <span class="p">:</span>
-<span class="g g-Whitespace">      </span><span class="mi">6</span><span class="w">     </span><span class="sd">'''</span>
-<span class="g g-Whitespace">      </span><span class="mi">7</span><span class="sd">     the exponential probability density function</span>
-<span class="g g-Whitespace">      </span><span class="mi">8</span><span class="sd">     '''</span>
-<span class="ne">----&gt; </span><span class="mi">9</span>     <span class="k">return</span> <span class="n">exp</span> <span class="p">(</span><span class="o">-</span><span class="mi">1</span> <span class="o">*</span> <span class="n">x</span> <span class="o">/</span> <span class="n">tau</span><span class="p">)</span> <span class="o">/</span> <span class="n">tau</span>
-
-<span class="ne">KeyboardInterrupt</span>: 
-</pre></div>
-</div>
-<img alt="../../../_images/05111d3a71199e5b12a5fa1f47080d78d0d058885fb9de5bc32bf12a98f4d6e0.png" src="../../../_images/05111d3a71199e5b12a5fa1f47080d78d0d058885fb9de5bc32bf12a98f4d6e0.png" />
+<img alt="../../../_images/209da3c1a1af414081b1f69fbf8cd26f16cf52d0905f844a995e92d3e88d5a62.png" src="../../../_images/209da3c1a1af414081b1f69fbf8cd26f16cf52d0905f844a995e92d3e88d5a62.png" />
 </div>
 </div>
 </section>
@@ -761,7 +726,7 @@ along with the horizontal segment used for its determination.</p></li>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../../_images/123ce1e8016232d66efd8528ef28d00609c5755d522aa1a9a94e09932c4776f4.png" src="../../../_images/123ce1e8016232d66efd8528ef28d00609c5755d522aa1a9a94e09932c4776f4.png" />
+<img alt="../../../_images/6e45e977ac0451d48c274143b877a1a1af3d5fb2c955bace3b48422f2a4a1d5a.png" src="../../../_images/6e45e977ac0451d48c274143b877a1a1af3d5fb2c955bace3b48422f2a4a1d5a.png" />
 </div>
 </div>
 </section>
@@ -818,11 +783,11 @@ with the one calculated from the distribution of the numbers saved in the list.<
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>sigma ricavata dai toy:       0.2843224207360238
-sigma con il metodo grafico:  0.30647450558155054
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>sigma ricavata dai toy:       0.2970602591973954
+sigma con il metodo grafico:  0.2593922789656997
 </pre></div>
 </div>
-<img alt="../../../_images/d21c5ff277588b90bdc415ed369cbc8a171d965a17fa4ecb42f9e52e3e457cc3.png" src="../../../_images/d21c5ff277588b90bdc415ed369cbc8a171d965a17fa4ecb42f9e52e3e457cc3.png" />
+<img alt="../../../_images/0a36ea68250de7c0744063837f184ad1a85ac170ab5e1e8568f16ab95c5c511a.png" src="../../../_images/0a36ea68250de7c0744063837f184ad1a85ac170ab5e1e8568f16ab95c5c511a.png" />
 </div>
 </div>
 </section>
@@ -870,7 +835,7 @@ and the parameter value on the vertical axis.</p></li>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../../_images/cfc203cc8a3510f304c00c74b93baaddcb5cd340ce80ac228bdb6bf1c9e4c2ee.png" src="../../../_images/cfc203cc8a3510f304c00c74b93baaddcb5cd340ce80ac228bdb6bf1c9e4c2ee.png" />
+<img alt="../../../_images/849922edd25baa9bbe052b79a0db482d55c0f150739626564f9f2bdfb4ab18cf.png" src="../../../_images/849922edd25baa9bbe052b79a0db482d55c0f150739626564f9f2bdfb4ab18cf.png" />
 </div>
 </div>
 </section>

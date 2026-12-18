@@ -42,3 +42,21 @@ study the distribution of the minimum of the cost function
 used by `iminuit` in Gaussian fits.
   * Does it match a $\chi^2$ distribution for any number of events,
     for the cases of maximum likelihood, extended maximum likelihood, and least squares?
+
+## Exercise 12.5
+
+Implement the full example of the fit of a Gaussian signal
+on top of an exponential background described during the lecture.
+  * Generate the sample to be fit with pseudo-random
+    numbers.
+  * Check whether the fits is converging with no help
+    as a function of the sample size 
+    and of the relative aboundane of signal over 
+    background.
+  * Study the bias of the result for the fit parameters
+    by looking at their distribution built with toy experiments.
+  * Check whether the resulting parameters are correlated
+    by plotting 2D correlation distributions
+    with toy experiments.
+  * Implement the same fit with a uniform background model
+    and a parabolic one.
