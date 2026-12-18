@@ -34,6 +34,7 @@
   * In the case of maximum likelihood,
     the joint probability of the observed counts
     in the histogram bins is assumed to be multinomial:
+    
 $$
 \mathcal{L}(\theta) = N!\prod_{i=1}^K \frac{\pi_i(\theta)^{n_i}}{n_i!}
 $$
