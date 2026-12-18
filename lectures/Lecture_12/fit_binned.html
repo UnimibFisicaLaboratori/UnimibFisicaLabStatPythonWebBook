@@ -571,15 +571,11 @@ the function <em><strong>Q<sup>2</sup>(θ)</strong></em> is usually the followin
 <h3><span class="section-number">12.1.2. </span>Fit of binned distributions with the maximum likelihood method<a class="headerlink" href="#fit-of-binned-distributions-with-the-maximum-likelihood-method" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p>In the case of maximum likelihood,
-it is assumed that in each bin the counts follow a <strong>Poissonian probability distribution</strong>
-with expected value <span class="math notranslate nohighlight">\(\mu = F_i(\theta)\)</span>:</p></li>
-</ul>
-<div class="math notranslate nohighlight">
-\[
-  \mathcal{L}(\theta) = \prod_{i=1}^K \frac{e^{-\pi_i(\theta)}\pi_i(\theta)^{n_i}}{n_i!}
-  \]</div>
-<ul class="simple">
-<li><p>where <span class="math notranslate nohighlight">\(\pi_i(\theta)\)</span> is the <strong>expected number of events</strong> in each bin</p></li>
+the joint probability of the observed counts
+in the histogram bins is assumed to be multinomial:
+$<span class="math notranslate nohighlight">\(
+\mathcal{L}(\theta) = N!\prod_{i=1}^K \frac{\pi_i(\theta)^{n_i}}{n_i!}
+\)</span>$</p></li>
 </ul>
 </section>
 <section id="choosing-amongst-the-least-squares-and-the-maximum-likelihood">

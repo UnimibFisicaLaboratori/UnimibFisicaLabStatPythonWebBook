@@ -31,15 +31,12 @@
 
 ### Fit of binned distributions with the maximum likelihood method
 
-  * In the case of maximum likelihood, 
-    it is assumed that in each bin the counts follow a **Poissonian probability distribution** 
-    with expected value $\mu = F_i(\theta)$:
-
-  $$
-  \mathcal{L}(\theta) = \prod_{i=1}^K \frac{e^{-\pi_i(\theta)}\pi_i(\theta)^{n_i}}{n_i!}
-  $$
-
-  * where $\pi_i(\theta)$ is the **expected number of events** in each bin
+  * In the case of maximum likelihood,
+    the joint probability of the observed counts
+    in the histogram bins is assumed to be multinomial:
+$$
+\mathcal{L}(\theta) = N!\prod_{i=1}^K \frac{\pi_i(\theta)^{n_i}}{n_i!}
+$$
 
 ### Choosing amongst the least squares and the maximum likelihood
 
